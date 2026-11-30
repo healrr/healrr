@@ -46,7 +46,7 @@
  <summary> ㅤ ㅤ ㅤㅤ ㅤㅤ  $\color{#cfbcb0}{extended}$ ㅤㅤ</summary>
 
 
-[prn.cc](https://pronouns.cc/@healrrkit)
+[prn.cc](https://pronouns.cc/@healrrkit) [rentry](https://rentry.co/shuricoill)
 
  hi im medelliot or elliot :) im apagender and unlabeled. im a really big fan of phighting and a lvl 200+ medkit main + pretty much almost a onetrick. i am awkward and socially stunted ( or foggyminded ) so please be patient with me. i really like phighting, psychology, summercamp island, lost temple, mcyt, unstable universe, lifesteal, typology, and birds.
  
