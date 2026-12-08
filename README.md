@@ -1,14 +1,15 @@
+hi lets try to get my text down here v
 <table>
     <tr>
       <td>
-    $\color{#5e4028}{\textsf{ 𓏼⠀ ⠀𓈒 ⠀ ⠀⠀ ⠀.  ⠀⠀ ⠀⌣  ⠀ ⠀  ⠀⠀ ⠀⠀༉ 𓂃⠀ ⠀  ⠀⠀⠀݁𓏲 ⠀  }}$
+          <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/Screenshot%202026-12-08%20185304.png" />  
    </td>
     </tr>
   </table>
   
  <table>
     <tr>
-      <td> <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/muffins.jpg" /> 
+      <td> <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/e87a7135c8a767fdde8021f7226e9b13.jpg" /> 
        </td>
     </tr>
   </table>
