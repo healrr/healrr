@@ -2,7 +2,7 @@
 <table>
     <tr>
       <td>
-          <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/Screenshot%202026-12-08%20185304.png" />  
+          <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/Screenshot%202026-12-08%20193859.png" />  
    </td>
     </tr>
   </table>
