@@ -8,10 +8,11 @@
   
  <table>
     <tr>
-      <td> <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/muffins.jpg" />
+      <td> <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/muffins.jpg" /> 
        </td>
     </tr>
   </table>
+  
 
 <table>
     <tr>
