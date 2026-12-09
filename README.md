@@ -1,4 +1,12 @@
 
+<div align="right">
+
+test text
+
+</div>
+
+<div align="left">
+
 <table>
     <tr>
       <td>
@@ -23,3 +31,4 @@ $\color{#5e4028}{\textsf{ 𖹭⠀ ⠀𓈒 .⠀ ⠀  ⠀⠀ ₕᵒʷ ᵐᵃⁿʸ 
        </td>
     </tr>
   </table>
+</div>
