@@ -1,9 +1,4 @@
 
-<div align="right">
-
-test text
-
-</div>
 
 <div align="left">
 
