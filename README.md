@@ -17,7 +17,7 @@
         <td>$\color{#63443c}{\textsf{◌⠀ ℳeძe𝓁liot̮ 𑜷}}$ $\color{#63443c}{\textsf{ₑₗₗᵢoₜ ᭪݁}}$
             
             
-   $\color{#ad9c7f}{\textsf{αⁿʸ/⠀ all}}$ <img width="30" src="https://64.media.tumblr.com/1d456ba4eb69d7f599512ca2d69976a7/5a46b92938e2c24a-fb/s75x75_c1/4feccd30fde565dedd504c1663dcdf91b112cfa7.gifv" />
+   $\color{#ad9c7f}{\textsf{αⁿʸ/⠀ all}}$ <img width="30" src="https://64.media.tumblr.com/e88a8c17e5607210da87ae1f211d803f/0124dcfb1a5d36d9-71/s75x75_c1/771191da5128a4ab35a29aaf1f0ced8eac0b33e2.gifv" />
        </td>
     </tr>
   </table>
