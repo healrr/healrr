@@ -25,7 +25,7 @@
       <td> $\color{#5e4028}{\textsf{.⠀ ⠀  ⠀ 𖹭⠀ ⠀𓈒 .⠀ ᵂʰⁱⁿʸ ᵖˡᵉᵃᵈⁱⁿᵍ ᵃⁿᵈ ˢᵗᵘᵖⁱᵈ ᵉˣᵖˡᵃⁿᵃᵗⁱᵒⁿˢ⠀⠀   ⠀݁𓏲 ⠀  . }}$
       </td>
      <td>
-$\color{#5e4028}{\textsf{ text box }}$
+$\color{#5e4028}{\textsf{ text box⠀   }}$
        </td>
     </tr>
   </table>
