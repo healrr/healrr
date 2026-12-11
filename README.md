@@ -25,7 +25,7 @@
       <td> $\color{#5e4028}{\textsf{.⠀ ⠀ 𖹭⠀ ⠀𓈒 .⠀ ᵂʰⁱⁿʸ ᵖˡᵉᵃᵈⁱⁿᵍ ᵃⁿᵈ ˢᵗᵘᵖⁱᵈ ᵉˣᵖˡᵃⁿᵃᵗⁱᵒⁿˢ⠀⠀ ⠀݁𓏲 ⠀  . }}$
       </td>
      <td>
-<details> <summary> $\color{#5e4028}{\textsf{⠀ ⠀⠀ click me ⠀  ⠀  }}$ </summary>
+<details> <summary> $\color{#5e4028}{\textsf{⠀ ⠀⠀click me ⠀  ⠀ }}$ </summary>
        </td>
     </tr>
   </table>
