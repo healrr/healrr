@@ -5,7 +5,7 @@
 <table>
     <tr>
       <td>
-          <img width="480" src="https://file.garden/ajK33fTlUG_SuFkN/Screenshot%202026-12-11%20134136.png" />  
+          <img width="478" src="https://file.garden/ajK33fTlUG_SuFkN/Screenshot%202026-12-11%20134136.png" />  
    </td>
     </tr>
   </table>
@@ -24,7 +24,7 @@
     <tr>
       <td>
     
-$\color{#5e4028}{\textsf{.⠀ ⠀  ⠀ 𖹭⠀ ⠀𓈒 .⠀ ⠀  ⠀⠀ ₕᵒʷ ᵐᵃⁿʸ ˢᵖᵉᶜⁱᵃˡ ᵖᵉᵒᵖˡᵉ ᶜʰᵃⁿᵍᵉ⠀ ⠀  ?⠀⠀ ⠀  ⠀⠀  ⠀݁𓏲 ⠀ ⠀ ⠀  ⠀⠀  }}$
+$\color{#5e4028}{\textsf{.⠀ ⠀  ⠀ 𖹭⠀ ⠀𓈒 .⠀ ⠀  ⠀⠀ ₕᵒʷ ᵐᵃⁿʸ ˢᵖᵉᶜⁱᵃˡ ᵖᵉᵒᵖˡᵉ ᶜʰᵃⁿᵍᵉ⠀ ⠀  ?⠀⠀ ⠀  ⠀⠀  ⠀݁𓏲 ⠀ ⠀ ⠀   }}$
        </td>
     </tr>
   </table>
