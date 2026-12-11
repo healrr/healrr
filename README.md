@@ -17,7 +17,7 @@
         <td>$\color{#63443c}{\textsf{◌⠀ ℳeძe𝓁liot̮ 𑜷}}$ $\color{#63443c}{\textsf{ₑₗₗᵢoₜ ᭪݁}}$
             
             
-   $\color{#63443c}{\textsf{αⁿʸ}}$
+   $\color{#ad9c7f}{\textsf{αⁿʸ}}$
        </td>
     </tr>
   </table>
