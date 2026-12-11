@@ -14,7 +14,7 @@
      <tr>
       <td> <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/e87a7135c8a767fdde8021f7226e9b13.jpg" />
       </td>
-        <td> ⠀$\color{#63443c}{\textsf{ℳeძe𝓁liot̮ 𑜷}}$ $\color{#63443c}{\textsf{ₑₗₗᵢoₜ}}$⠀⠀
+        <td>⠀$\color{#63443c}{\textsf{ℳeძe𝓁liot̮ 𑜷}}$ $\color{#63443c}{\textsf{ₑₗₗᵢoₜ}}$⠀⠀
        </td>
     </tr>
   </table>
