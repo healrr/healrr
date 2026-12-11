@@ -11,8 +11,10 @@
   </table>
   
  <table>
-    <tr>
-      <td> <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/e87a7135c8a767fdde8021f7226e9b13.jpg" /> 
+     <tr>
+      <td> <img width="300" src="https://file.garden/ajK33fTlUG_SuFkN/e87a7135c8a767fdde8021f7226e9b13.jpg" />
+      </td>
+        <td> test
        </td>
     </tr>
   </table>
