@@ -1,4 +1,4 @@
-
+<img width="522" height="402" alt="image" src="https://github.com/user-attachments/assets/be4dba13-12c1-476f-8be7-e09eea1c5532" />
 
 <div align="left">
 
@@ -25,7 +25,7 @@
       <td> $\color{#5e4028}{\textsf{.⠀ ⠀ 𖹭⠀ ⠀𓈒 .⠀ ᵂʰⁱⁿʸ ᵖˡᵉᵃᵈⁱⁿᵍ ᵃⁿᵈ ˢᵗᵘᵖⁱᵈ ᵉˣᵖˡᵃⁿᵃᵗⁱᵒⁿˢ⠀⠀   ⠀݁𓏲 ⠀  . }}$
       </td>
      <td>
-$\color{#5e4028}{\textsf{⠀ ⠀ text box⠀   }}$
+$\color{#5e4028}{\textsf{⠀ ⠀ click me ⠀   }}$
        </td>
     </tr>
   </table>
