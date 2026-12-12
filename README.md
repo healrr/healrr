@@ -21,7 +21,7 @@
 
 $\color{#63443c}{\textsf{ֺּׅ𓏽⠀  dᵉ꠹ᵖᵉʳᵃᵗᵉ⠀ ᵇ𝑒ᵍᵍⁱⓝᵍ ᭪ ݁ ๋}}$ 
 
-$\color{#ad9c7f}{\textsf{² ᵃᵛ◌iძ ur seperation}}$
+$\color{#ad9c7f}{\textsf{۫ ׅ to ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
        </td>
     </tr>
   </table>
