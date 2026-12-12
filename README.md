@@ -20,6 +20,8 @@
    $\color{#ad9c7f}{\textsf{αⁿʸ all}}$ <img width="30" src="https://64.media.tumblr.com/e88a8c17e5607210da87ae1f211d803f/0124dcfb1a5d36d9-71/s75x75_c1/771191da5128a4ab35a29aaf1f0ced8eac0b33e2.gifv" />$\color{#ad9c7f}{\textsf{ 𝒞+h ꫀₙc ͜𓐇˚ִִ𓈒}}$
 
 $\color{#63443c}{\textsf{ֺּׅ𓏽⠀  dᵉ꠹ᵖᵉʳᵃᵗᵉ⠀ ᵇ𝑒ᵍᵍⁱⓝᵍ ᭪ ݁ ๋}}$ 
+
+$\color{#ad9c7f}{\textsf{2 avoid ur seperation}}$
        </td>
     </tr>
   </table>
