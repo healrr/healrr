@@ -35,12 +35,15 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
 <details> <summary> $\color{#5e4028}{\textsf{⠀ ⠀⠀extended ⠀  }}$ </summary>
 . <div>
     <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀intro ⠀  }}$ </summary>
+        still in wip
         </div>
         <div>
     <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀links ⠀  }}$ </summary>
+        still in wip
         </div>
         <div>
         <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀friends ⠀  }}$ </summary>
+            still in wip
             </div>
        </td>
     </tr>
