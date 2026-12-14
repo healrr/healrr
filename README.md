@@ -39,7 +39,9 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
         </div>
         <div>
     <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀links ⠀  }}$ </summary>
-        still in wip
+        
+[rentry](https://rentry.co/shuricoill) [tiktok](https://www.tiktok.com/@medelliot)
+[twitter](https://x.com/med3lliot) [color my tree](https://colormytree.me/2026/01M8XX383N2T6YABNX1VNZACD4)
         </div>
         <div>
         <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀friends ⠀  }}$ </summary>
