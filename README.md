@@ -39,6 +39,8 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
         </div>
         <div>
     <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀links ⠀  }}$ </summary>
+
+♡ plan z gang: jolly nopolah , jolly richii , grinch amarion :) ♡
         
 [rentry](https://rentry.co/shuricoill) [tiktok](https://www.tiktok.com/@medelliot)
 
@@ -46,7 +48,20 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
         </div>
         <div>
         <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀friends ⠀  }}$ </summary>
-            still in wip
+            rob11xians:
+            [ren](https://github.com/corruptedscall)[karter/kiki](https://github.com/pwppy)
+
+[kaito](https://github.com/clockworkclover)[jay](https://github.com/deviousduoz)
+
+[ophelia](https://github.com/TheTrueEyecollective)[chance/arle](https://github.com/casino-flush)
+
+[null/peri](https://github.com/202xyuri)[avery](https://github.com/pinklampshade)
+
+[scarlet](https://github.com/scarletzgrimz)[elli](https://github.com/prizeflush)
+
+starfire/wildfire duo: [mello](https://github.com/PIanetlords)
+
+
             </div>
        </td>
     </tr>
