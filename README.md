@@ -40,7 +40,6 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
         <div>
     <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀links ⠀  }}$ </summary>
 
-♡ plan z gang: jolly nopolah , jolly richii , grinch amarion :) ♡
         
 [rentry](https://rentry.co/shuricoill) [tiktok](https://www.tiktok.com/@medelliot)
 
@@ -48,7 +47,10 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
         </div>
         <div>
         <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀friends ⠀  }}$ </summary>
-            rob11xians:
+
+♡ plan z gang: jolly nopolah , jolly richii , grinch amarion :) ♡
+
+ rob11xians:
 
 [ren](https://github.com/corruptedscall) [karter/kiki](https://github.com/pwppy)
 
