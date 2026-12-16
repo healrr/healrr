@@ -49,7 +49,8 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
         <div>
         <details> <summary> $\color{#ad9c7f}{\textsf{⠀ ⠀⠀friends ⠀  }}$ </summary>
             rob11xians:
-            [ren](https://github.com/corruptedscall)[karter/kiki](https://github.com/pwppy)
+
+[ren](https://github.com/corruptedscall)[karter/kiki](https://github.com/pwppy)
 
 [kaito](https://github.com/clockworkclover)[jay](https://github.com/deviousduoz)
 
@@ -60,8 +61,6 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
 [scarlet](https://github.com/scarletzgrimz)[elli](https://github.com/prizeflush)
 
 starfire/wildfire duo: [mello](https://github.com/PIanetlords)
-
-
             </div>
        </td>
     </tr>
