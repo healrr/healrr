@@ -52,6 +52,10 @@ $\color{#ad9c7f}{\textsf{ ׅto ᵃᵛ◌iძ ur ׅ꯱epe𝓇ation}}$
 
  rob11xians:
 
+ I YUMESHIP WITH ROB11XIANS AND I AM ALWAYS CANON
+ DO NOT LISTEN TO MY DOUBLES MY YUME IS CANON 
+ IM NONSHARING VOIDSHARING AND THEY ARE MY PAWNS
+
 [ren](https://github.com/corruptedscall) [karter/kiki](https://github.com/pwppy)
 
 [kaito](https://github.com/clockworkclover) [jay](https://github.com/deviousduoz)
